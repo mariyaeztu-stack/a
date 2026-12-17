@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>5. Hafta - CSS Anlatımı</title>
+    <style>
+        body {
+            background-color: #fbf7f9;
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            margin: 0;
+            padding: 30px 0;
+            color: #3a3546;
+        }
+        .kapsayici {
+            width: 82%;
+            margin: 0 auto;
+        }
+        .geri-link {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #ffffff;
+            color: #7c68b3;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: 1px solid #efe8f2;
+            margin-bottom: 20px;
+        }
+        .ust-kutu {
+            background-color: #f4eef8;
+            border-radius: 24px;
+            padding: 30px 35px;
+            margin-bottom: 22px;
+        }
+        .ust-kutu h1 {
+            margin: 0 0 10px 0;
+            color: #2d283e;
+            font-size: 28px;
+        }
+        .ust-kutu p {
+            margin: 0;
+            color: #5c5470;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        .yontem-kart {
+            background-color: #ffffff;
+            border: 1px solid #efe8f2;
+            border-left: 6px solid #9b84d3;
+            border-radius: 20px;
+            padding: 20px 26px;
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+        code {
+            background-color: #f4eef8;
+            color: #7a5ec4;
+            padding: 3px 8px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="kapsayici">
+        <a href="index.html" class="geri-link">← Ana Sayfaya Dön</a>
+
+        <div class="ust-kutu">
+            <h1>5. Hafta: CSS (Cascading Style Sheets) Nedir?</h1>
+            <p>CSS, HTML ile oluşturulan sayfalara renk, yazı tipi, kenarlık ve düzen kazandırmak için kullanılır.</p>
+        </div>
+
+        <div class="yontem-kart">
+            <b>1. Satır İçi CSS:</b> Doğrudan HTML etiketinin içine <code>style=""</code> yazılarak uygulanır.
+        </div>
+
+        <div class="yontem-kart">
+            <b>2. Dahili CSS:</b> Sayfanın <code>&lt;head&gt;</code> bölümünde <code>&lt;style&gt;</code> etiketi içinde yazılır.
+        </div>
+
+        <div class="yontem-kart">
+            <b>3. Harici CSS:</b> Ayrı bir <code>.css</code> dosyası açılıp <code>&lt;link&gt;</code> etiketiyle sayfaya bağlanır.
+        </div>
+    </div>
+</body>
+</html>

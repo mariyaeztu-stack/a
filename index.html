@@ -1,0 +1,574 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>14 Haftalık Ödev Portfolyom</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5efff;
+    color: #35204f;
+}
+
+
+
+header {
+    background: #32134f;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #c99aff;
+}
+
+nav a {
+    color: #eee0ff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #c99aff;
+}
+.hero {
+    background: linear-gradient(120deg, #48216e, #7139a1, #9b65c9);
+    min-height: 390px;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    color: white;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text small {
+    color: #e1c5ff;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 47px;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #dfbdff;
+}
+
+.hero p {
+    line-height: 1.9;
+    color: #eee1ff;
+    font-size: 16px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #e4caff;
+    color: #48216e;
+    padding: 14px 27px;
+    border-radius: 30px;
+    margin-top: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.hero-image {
+    width: 40%;
+    max-width: 440px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 5px solid #ffffff50;
+    box-shadow: 0 15px 35px #1d0c3266;
+}
+
+
+
+.container {
+    width: 88%;
+    max-width: 1300px;
+    margin: 65px auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-heading small {
+    color: #9258bd;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #48216e;
+    margin-top: 10px;
+}
+
+.section-heading p {
+    color: #806b94;
+    margin-top: 12px;
+}
+
+
+.week-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.week-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 7px 23px #48216e12;
+    border: 1px solid #eadcf8;
+    transition: .35s;
+}
+
+.week-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 32px #48216e30;
+    border-color: #a976d0;
+}
+
+.image-area {
+    height: 175px;
+    overflow: hidden;
+    position: relative;
+}
+
+.image-area img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.week-card:hover img {
+    transform: scale(1.09);
+}
+
+.week-number {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    background: #48216e;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-content {
+    padding: 21px;
+}
+
+.card-content h3 {
+    font-size: 17px;
+    color: #512777;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #887a96;
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 44px;
+}
+
+.card-link {
+    display: block;
+    margin-top: 17px;
+    color: #8952b8;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+
+.info-section {
+    background: #e9dcf8;
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.info-section h2 {
+    color: #48216e;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.info-section p {
+    color: #735c89;
+    line-height: 1.8;
+}
+
+footer {
+    background: #32134f;
+    text-align: center;
+    padding: 28px;
+    color: #e8d8fa;
+    font-size: 14px;
+    line-height: 2;
+}
+
+footer span {
+color: #c99aff;
+}
+
+
+@media(max-width:1000px) {
+ .week-grid {
+ grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero h1 {
+    font-size: 38px;
+    }
+}
+
+@media(max-width:700px) {
+header {
+justify-content: center;
+text-align: center;
+    }
+
+    nav a {
+    margin: 8px;
+    display: inline-block;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+    width: 100%;
+    }
+
+    .week-grid {
+     grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:480px) {
+    .week-grid {
+    grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+    font-size: 32px;
+    }
+
+    .section-heading h2 {
+    font-size: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+
+
+<header>
+<div class="logo">MY<span>PORTFOLIO.</span></div>
+
+    <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="#haftalar">Ödevlerim</a>
+        <a href="#hakkimda">Hakkımda</a>
+</nav>
+</header>
+
+
+
+    <section class="hero">
+    <div class="hero-text">
+    <small>WEB TASARIM PORTFOLYOSU</small>
+
+      
+
+
+        <a href="#haftalar" class="hero-btn">
+            Ödevlerimi Keşfet 
+    </a>
+    </div>
+
+    <img class="hero-image"
+    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85"
+    alt="Bilgisayar ve web tasarım çalışma masası">
+
+</section>
+
+
+<div class="container" id="haftalar">
+<div class="section-heading">
+        <small>ÇALIŞMALARIM</small>
+        <h2>Haftalık Ödevlerim</h2>
+        <p>İncelemek istediğin haftanın üzerine tıklayabilirsin.</p>
+</div>
+<div class="week-grid">
+
+       
+
+        <a href="hafta1.html" class="week-card">
+        <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80" alt="Kedi">
+                <span class="week-number">1. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Kediler</h3>
+                <p>Kedileri tanıtan ilk HTML çalışmam.</p>
+                <span class="card-link">Projeyi Gör </span>
+        </div>
+        </a>
+
+        
+
+        <a href="hafta2.html" class="week-card">
+         <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=80" alt="Web terimleri">
+                <span class="week-number">1. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Web Terimleri</h3>
+                <p>İnternet ve web dünyasının temel kavramları.</p>
+                <span class="card-link">Projeyi Gör </span>
+        </div>
+        </a>
+
+        
+
+     <a href="hafta3.html" class="week-card">
+     <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=600&q=80" alt="HTML kodları">
+                <span class="week-number">2. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>HTML Etiketleri</h3>
+                <p>HTML etiketleri ve kullanım alanları.</p>
+                <span class="card-link">Projeyi Gör </span>
+        </div>
+        </a>
+
+
+
+        <a href="hafta4.html" class="week-card">
+        <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=600&q=80" alt="Web bağlantıları">
+                <span class="week-number">3. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Linkler</h3>
+                <p>Web sayfalarına bağlantı ekleme uygulaması.</p>
+                <span class="card-link">Projeyi Gör </span>
+         </div>
+        </a>
+
+       
+        <a href="hafta5.html" class="week-card">
+         <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="Web tasarım">
+                <span class="week-number">3. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>CSS Anlatımı</h3>
+                <p>CSS ile web sayfalarını biçimlendirme.</p>
+                <span class="card-link">Projeyi Gör </span>
+        </div>
+        </a>
+
+
+
+        <a href="hafta6.html" class="week-card">
+     <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Tarayıcı ve bilgisayar">
+                <span class="week-number">4. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Explorer Örneği</h3>
+                <p>Tarayıcı ve web sayfası görüntüleme örneği.</p>
+                <span class="card-link">Projeyi Gör </span>
+         </div>
+        </a>
+
+        
+
+        <a href="hafta7.html" class="week-card">
+         <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="CSS kodları">
+                <span class="week-number">5. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>CSS Seçicileri</h3>
+                <p>CSS seçicileriyle elemanları düzenleme.</p>
+          <span class="card-link">Projeyi Gör</span>
+            </div>
+        </a>
+
+    
+
+        <a href="hafta8.html" class="week-card">
+        <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Web sayfası tasarımı">
+                <span class="week-number">6. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Sayfalar ve CSS Uygulaması</h3>
+                <p>Sayfalar ve CSS ile tasarım uygulaması.</p>
+          <span class="card-link">Projeyi Gör </span>
+            </div>
+        </a>
+        
+
+        <a href="hafta9.html" class="week-card">
+        <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=600&q=80" alt="Web sitesi menüsü">
+                <span class="week-number">7. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Dikey Menü Sitesi</h3>
+                <p>Dikey navigasyon menüsü tasarımı.</p>
+                <span class="card-link">Projeyi Gör </span> </div>
+        </a>
+
+        
+
+        <a href="hafta10.html" class="week-card">
+        <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80" alt="Web tasarım çalışma ortamı">
+                <span class="week-number">7. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Yatay Menülü Site</h3>
+                <p>Yatay menü kullanarak web sitesi oluşturma.</p>
+                <span class="card-link">Projeyi Gör </span>
+        </div>
+        </a>
+
+    
+
+        <a href="hafta11.html" class="week-card">
+            <div class="image-area">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Bilgisayar çalışma alanı">
+            <span class="week-number">12. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>üye kayt formu</h3>
+               
+                <span class="card-link">Projeyi Gör </span>
+         </div>
+        </a>
+
+    
+
+        <a href="hafta12.html" class="week-card">
+        <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Ürün tanıtımı">
+                <span class="week-number">9. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Bootstrap Ürün Tanıtımı</h3>
+                <p>Bootstrap ile ürün tanıtım sayfası.</p>
+                <span class="card-link">Projeyi Gör </span>  </div>
+        </a>
+
+        
+
+        <a href="hafta13.html" class="week-card">
+            <div class="image-area">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=80" alt="Pembe güller">
+           <span class="week-number">10. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Isparta Gülleri</h3>
+                <p>Isparta güllerini tanıtan web sitesi.</p>
+                <span class="card-link">Projeyi Gör</span>
+     </div>
+        </a>
+
+        
+        <a href="hafta14.html" class="week-card">
+        <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=600&q=80" alt="Kahve dükkanı">
+                <span class="week-number">11. HAFTA</span>
+            </div>
+            <div class="card-content">
+                <h3>Kahve Satış Sitesi</h3>
+                <p>Kahve ürünlerini tanıtan satış sitesi.</p>
+                <span class="card-link">Projeyi Gör </span>
+         </div>
+        </a>
+</div>
+</div>
+
+
+
+
+
+
+
+<section class="info-section" id="hakkimda">
+<h2>Hakkımda</h2>
+  
+</section>
+
+<footer>
+ 
+    <p>14 Haftalık Web Tasarım Ödevlerim</p>
+
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+

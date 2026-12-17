@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>7. Hafta - CSS Seçiciler</title>
+    <style>
+        body {
+            background-color: #fbf7f9;
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            margin: 0;
+            padding: 30px 0;
+            color: #3a3546;
+        }
+        .kapsayici {
+            width: 82%;
+            margin: 0 auto;
+        }
+        .geri-link {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #ffffff;
+            color: #7c68b3;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: 1px solid #efe8f2;
+            margin-bottom: 20px;
+        }
+        .baslik-kutu {
+            background-color: #f4eef8;
+            border-radius: 24px;
+            padding: 28px 35px;
+            margin-bottom: 22px;
+        }
+        .baslik-kutu h1 {
+            margin: 0;
+            color: #2d283e;
+            font-size: 28px;
+        }
+
+        /* Etiket Seçici */
+        h2 {
+            color: #7a5ec4;
+            border-bottom: 2px solid #e6dcfc;
+            padding-bottom: 6px;
+            margin-top: 24px;
+        }
+
+        /* Sınıf (.class) Seçici */
+        .uyari-kutu {
+            background-color: #ffffff;
+            border: 1px solid #efe8f2;
+            border-left: 5px solid #4aa382;
+            border-radius: 16px;
+            padding: 14px 18px;
+            margin-bottom: 12px;
+            color: #4a435c;
+        }
+
+        /* Kimlik (#id) Seçici */
+        #ozel-satir {
+            background-color: #fcf3d4;
+            color: #5c4914;
+            font-weight: bold;
+            padding: 14px 18px;
+            border-radius: 16px;
+            border: 1px solid #f2e1a6;
+        }
+    </style>
+</head>
+<body>
+    <div class="kapsayici">
+        <a href="index.html" class="geri-link">← Ana Sayfaya Dön</a>
+
+        <div class="baslik-kutu">
+            <h1>7. Hafta: CSS Seçiciler (Selectors)</h1>
+        </div>
+
+        <h2>1. Etiket Seçici</h2>
+        <p>Sayfadaki tüm h2 etiketleri bu kurala göre biçimlendirildi.</p>
+
+        <h2>2. Sınıf (.class) Seçici</h2>
+        <div class="uyari-kutu">Bu kutu <b>.uyari-kutu</b> sınıfı ile şekillendirildi. Birden fazla yerde kullanılabilir.</div>
+        <div class="uyari-kutu">Aynı sınıfa sahip ikinci kutu.</div>
+
+        <h2>3. Kimlik (#id) Seçici</h2>
+        <div id="ozel-satir">Bu satır #ozel-satir kimliği ile tekil olarak biçimlendirildi.</div>
+    </div>
+</body>
+</html>

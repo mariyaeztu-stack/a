@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>9. Hafta - Dikey Menülü Site</title>
+    <style>
+        body {
+            background-color: #fbf7f9;
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            margin: 0;
+            color: #3a3546;
+        }
+        .ust {
+            background-color: #f4eef8;
+            color: #2d283e;
+            padding: 20px 30px;
+            border-bottom: 1px solid #e7def3;
+        }
+        .ust h2 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .sol-menu {
+            width: 230px;
+            float: left;
+            background-color: #ffffff;
+            border-right: 1px solid #efe8f2;
+            min-height: 430px;
+            padding: 20px 15px;
+            box-sizing: border-box;
+        }
+        .sol-menu a {
+            display: block;
+            color: #4a435c;
+            text-decoration: none;
+            font-weight: bold;
+            background-color: #fbf7f9;
+            border: 1px solid #efe8f2;
+            padding: 11px 14px;
+            margin-bottom: 10px;
+            border-radius: 14px;
+            border-left: 4px solid #9b84d3;
+            font-size: 14px;
+        }
+        .sag-icerik {
+            margin-left: 245px;
+            padding: 25px;
+        }
+        .kutu {
+            background-color: #ffffff;
+            border: 1px solid #efe8f2;
+            border-radius: 22px;
+            padding: 24px 28px;
+        }
+        .kutu h3 {
+            margin: 0 0 12px 0;
+            color: #7a5ec4;
+            font-size: 20px;
+        }
+        .kutu p {
+            line-height: 1.65;
+            color: #5c5470;
+        }
+        code {
+            background-color: #f4eef8;
+            color: #7a5ec4;
+            padding: 2px 7px;
+            border-radius: 7px;
+        }
+    </style>
+</head>
+<body>
+    <div class="ust">
+        <h2>9. Hafta: Dikey Menülü Web Sitesi</h2>
+    </div>
+
+    <div class="sol-menu">
+        <a href="index.html">← Ana Sayfa</a>
+        <a href="#bolum1">Genel Bakış</a>
+        <a href="#bolum2">Dikey Menü Mantığı</a>
+        <a href="#bolum3">Ders Notu</a>
+    </div>
+
+    <div class="sag-icerik">
+        <div id="bolum1" class="kutu">
+            <h3>Dikey Menü Nedir?</h3>
+            <p>Bağlantıların sayfanın sol veya sağ tarafında alt alta sıralandığı menü türüdür.</p>
+            <p id="bolum2"><b>Nasıl Yapılır?</b> Bağlantı etiketlerine <code>display: block;</code> verilerek alt alta gelmeleri sağlanır.</p>
+            <p id="bolum3"><b>Kullanımı:</b> Özellikle yönetim panelleri, bloglar ve ders notu sitelerinde sıkça tercih edilir.</p>
+        </div>
+    </div>
+</body>
+</html>

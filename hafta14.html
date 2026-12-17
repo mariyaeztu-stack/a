@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kahve Dükkanı - Taze Kahve & Çeşitleri</title>
+    <style>
+    
+        body {
+            background-color: #fbf7f9;
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #3a3546;
+        }
+
+        .ust-menu {
+            background-color: #ffffff;
+            width: 82%;
+            margin: 25px auto;
+            padding: 15px 30px;
+            border-radius: 30px;
+            border: 1px solid #efe8f2;
+            text-align: center;
+        }
+
+        .ust-menu a {
+            text-decoration: none;
+            color: #5c5470;
+            font-weight: bold;
+            margin: 0 14px;
+            font-size: 14px;
+        }
+
+        .menu-buton {
+            background-color: #9b84d3;
+            color: #ffffff !important;
+            padding: 8px 18px;
+            border-radius: 20px;
+        }
+
+            .karsilama-kutu {
+            width: 82%;
+            margin: 20px auto 35px auto;
+            background-color: #f4eef8;
+            border-radius: 25px;
+            padding: 40px 38px;
+            box-sizing: border-box;
+        }
+
+        .etiket {
+            background-color: #ffffff;
+            color: #7c68b3;
+            padding: 6px 15px;
+            border-radius: 15px;
+            font-size: 13px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 14px;
+        }
+
+        .karsilama-kutu h1 {
+            margin: 0 0 12px 0;
+            font-size: 34px;
+            color: #2d283e;
+        }
+
+        .karsilama-kutu h1 span {
+            color: #9b84d3;
+        }
+
+        .karsilama-kutu p {
+            margin: 0 0 22px 0;
+            font-size: 15px;
+            line-height: 1.65;
+            color: #5c5470;
+            max-width: 680px;
+        }
+
+        .ana-buton {
+            background-color: #9b84d3;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 11px 24px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+            display: inline-block;
+        }
+
+    
+        .bolum {
+            width: 82%;
+            margin: 0 auto 35px auto;
+        }
+
+        .bolum h2 {
+            color: #2d283e;
+            margin: 0 0 18px 0;
+            font-size: 24px;
+        }
+
+        
+        .kart-tablosu {
+            width: 100%;
+            border-spacing: 16px;
+            margin-left: -16px;
+            margin-right: -16px;
+        }
+
+        .urun-karti {
+            background-color: #ffffff;
+            border: 1px solid #efe8f2;
+            border-radius: 22px;
+            padding: 24px;
+            width: 33.3%;
+            vertical-align: top;
+        }
+
+        .rozet {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 48px;
+            font-weight: bold;
+            font-size: 17px;
+            margin-bottom: 14px;
+        }
+
+        .mor-rozet { background-color: #e6dcfc; color: #7a5ec4; }
+        .turuncu-rozet { background-color: #fde8dc; color: #d97a48; }
+        .yesil-rozet { background-color: #dcf5ec; color: #4aa382; }
+
+        .urun-karti h3 {
+            margin: 0 0 8px 0;
+            font-size: 19px;
+            color: #2d283e;
+        }
+
+        .urun-karti p {
+            margin: 0 0 16px 0;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #635c75;
+        }
+
+        .fiyat {
+            font-size: 20px;
+            font-weight: bold;
+            color: #7a5ec4;
+            margin-bottom: 14px;
+        }
+
+        .kart-buton {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #f4eef8;
+            color: #7a5ec4;
+            font-weight: bold;
+            font-size: 13px;
+            padding: 8px 18px;
+            border-radius: 15px;
+        }
+
+        
+        .detay-kutu {
+            background-color: #ffffff;
+            border: 1px solid #efe8f2;
+            border-radius: 22px;
+            padding: 26px 30px;
+            margin-bottom: 22px;
+        }
+
+        .detay-kutu h3 {
+            margin: 0 0 12px 0;
+            color: #7a5ec4;
+            font-size: 20px;
+        }
+
+        .detay-kutu p {
+            margin: 0 0 14px 0;
+            color: #5c5470;
+            line-height: 1.65;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 22px;
+            line-height: 1.85;
+            color: #4a435c;
+        }
+
+        
+        .alt-bant {
+            width: 82%;
+            margin: 20px auto 40px auto;
+            background-color: #ece4f5;
+            border-radius: 20px;
+            padding: 22px 30px;
+            box-sizing: border-box;
+        }
+
+        .alt-bant h3 {
+            margin: 0 0 5px 0;
+            color: #2d283e;
+            font-size: 17px;
+        }
+
+        .alt-bant p {
+            margin: 0;
+            color: #635c75;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <div class="ust-menu">
+        <a href="#vitrin">Ana Sayfa</a>
+        <a href="#urunler">Kahve Çeşitleri</a>
+        <a href="#hazirlama">Demleme Seçenekleri</a>
+        <a href="#iletisim">Sipariş & İletişim</a>
+        <a href="index.html" class="menu-buton">Ödevlere Dön</a>
+    </div>
+
+    
+    <div id="vitrin" class="karsilama-kutu">
+        <div class="etiket">Taze Kavrulmuş Çekirdekler ☕</div>
+        <h1>Günün Her Anına Eşlik Eden <span>Özel Kahveler</span></h1>
+        <p>
+            Özenle seçilmiş kahve çekirdeklerini dengeli kavrum profilleriyle hazırlıyor, 
+            ister çekirdek ister demleme yöntemine uygun öğütülmüş olarak kapınıza ulaştırıyoruz.
+        </p>
+        <a href="#urunler" class="ana-buton">Çeşitleri İncele →</a>
+    </div>
+
+    
+    <div id="urunler" class="bolum">
+        <h2>Öne Çıkan Kahve Paketleri (250g)</h2>
+
+        <table class="kart-tablosu">
+            <tr>
+                <td class="urun-karti">
+                    <div class="rozet mor-rozet">01</div>
+                    <h3>Etiyopya Yirgacheffe</h3>
+                    <p>Çiçeksi notalar, yumuşak içim ve ferah bitiş arayanlar için filtre kahveye uygun çekirdek.</p>
+                    <div class="fiyat">340 TL</div>
+                    <a href="#iletisim" class="kart-buton">Sipariş Bilgisi →</a>
+                </td>
+
+                <td class="urun-karti">
+                    <div class="rozet turuncu-rozet">02</div>
+                    <h3>Kolombiya Supremo</h3>
+                    <p>Fındık ve karamel aromalarının öne çıktığı, dengeli gövdeli günlük kahve seçeneği.</p>
+                    <div class="fiyat">310 TL</div>
+                    <a href="#iletisim" class="kart-buton">Sipariş Bilgisi →</a>
+                </td>
+
+                <td class="urun-karti">
+                    <div class="rozet yesil-rozet">03</div>
+                    <h3>Klasik Türk Kahvesi</h3>
+                    <p>İnce öğütülmüş yapısıyla bol köpüklü ve geleneksel kıvamda pişirmeye uygun özel harman.</p>
+                    <div class="fiyat">260 TL</div>
+                    <a href="#iletisim" class="kart-buton">Sipariş Bilgisi →</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+   
+    <div id="hazirlama" class="bolum">
+        <div class="detay-kutu">
+            <h3>Öğütme ve Demleme Seçenekleri</h3>
+            <p>Kahvelerimizi kullandığınız ekipmana göre farklı kalınlıklarda tercih edebilirsiniz:</p>
+            <ul>
+                <li><b>Çekirdek (Tüm Paketler):</b> Kendi değirmenini kullananlar için tazeliğini koruyan bütün çekirdek.</li>
+                <li><b>Filtre / French Press:</b> Orta ve orta-kalın öğütüm ile temiz ve dengeli fincanlar için.</li>
+                <li><b>Cezve (Türk Kahvesi):</b> Çok ince öğütüm ile klasik Türk kahvesi hazırlığına uygun.</li>
+            </ul>
+        </div>
+
+        <div id="iletisim" class="detay-kutu">
+            <h3>Sipariş ve İletişim</h3>
+            <p>
+                Toplu alımlar, hediye kutuları ve ürün detayları için <b>siparis@kahvedukkani.com</b> 
+                adresi üzerinden bize ulaşabilirsiniz.
+            </p>
+        </div>
+    </div>
+
+    <div class="alt-bant">
+        <h3>Kahve Vitrin Sayfası</h3>
+        
+    </div>
+
+</body>
+</html>
